@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env
+.env*.local
+.vercel/
+playwright-report/
+test-results/
+*.tsbuildinfo
+next-env.d.ts
+PORTFOLIO-LISTING.md
+.DS_Store
